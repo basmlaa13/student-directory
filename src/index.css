@@ -5,16 +5,11 @@
 body {
   font-family: "Inter", sans-serif;
 }
-
-/* the little dashed line at the top of each student card,
-   makes it look like it could be torn off a card catalog */
 .card-perforation {
   background-image: radial-gradient(circle, #d9d2c3 1.5px, transparent 1.5px);
   background-size: 10px 10px;
   background-position: center;
 }
-
-/* subtle focus ring so keyboard nav doesn't look broken */
 :focus-visible {
   outline: 2px solid #1f2a44;
   outline-offset: 2px;
